@@ -164,6 +164,14 @@ export default function Home() {
         <p><span className="mr-2 font-mono text-amber-300">02</span> Agent organizes safe next steps.</p>
         <p><span className="mr-2 font-mono text-amber-300">03</span> Every change stays reviewable.</p>
       </section>
+      <footer className="border-t border-white/8 px-5 py-6 text-xs text-zinc-600 sm:px-8">
+        <div className="mx-auto flex max-w-[1480px] flex-wrap items-center gap-x-6 gap-y-2">
+          <a href="https://github.com/Avinash1286/benchpilot" className="hover:text-white">Source on GitHub</a>
+          <Link href="/judge" className="hover:text-white">Judge quick start</Link>
+          <Link href="/about/safety" className="hover:text-white">Safety policy</Link>
+          <span className="ml-auto">MIT licensed · WebMCP Challenge 2026</span>
+        </div>
+      </footer>
     </main>
   );
 }

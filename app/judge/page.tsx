@@ -59,7 +59,7 @@ export default function JudgePage() {
                 <span className="font-mono text-amber-300">01</span>
                 <span>
                   Use ChatGPT’s desktop in-app browser, which supports WebMCP,
-                  or Chrome 149+ with{' '}
+                  or Chrome with{' '}
                   <code className="rounded bg-white/[0.05] px-1.5 py-0.5 text-xs text-zinc-300">
                     chrome://flags/#enable-webmcp-testing
                   </code>{' '}

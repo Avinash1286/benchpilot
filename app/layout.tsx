@@ -6,7 +6,10 @@ const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
 const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL ?? 'http://localhost:3000'),
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_APP_URL ??
+      'https://benchpilot.abinashyadav3-141.chatgpt.site',
+  ),
   title: 'BenchPilot — Agent-native electronics troubleshooting',
   description: 'A shared, safe, and inspectable evidence workspace for people and browser agents troubleshooting low-voltage electronics.',
   openGraph: {

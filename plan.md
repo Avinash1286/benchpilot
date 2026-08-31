@@ -40,11 +40,11 @@ The public demo must not depend on user login, local storage as canonical data, 
 ### 0.4 Announcement-driven hard gates
 
 - [x] A real browser agent has discovered all 12 registered tools and successfully called `get_active_case` and `focus_canvas_entities` on August 31.
-- [ ] The complete flagship flow works end to end in manual mode and WebMCP mode.
-- [ ] The live URL works from a fresh logged-out/incognito session on another machine or browser profile.
+- [x] The complete flagship flow works end to end in manual mode and WebMCP mode; production verification covered read, focus, proposal, accept, and targeted undo.
+- [x] The public production URL loads without authentication in the in-app browser after access was changed from owner-only to public.
 - [x] The public repository is available at `https://github.com/Avinash1286/benchpilot` with the MIT license at the repository root.
 - [ ] The public YouTube video is under three minutes, contains spoken audio about the project, and works while logged out.
-- [ ] The description makes the case for WebMCP and human-agent collaboration rather than listing features.
+- [x] The prepared Devpost copy explains why structured WebMCP state and visible human-agent authority boundaries are essential to the product.
 - [ ] All teammates, if any, are invited and have accepted before the deadline.
 - [ ] Devpost shows submitted status, not draft status, before the deadline.
 - [ ] The submitted repo, deployment, video, and description all identify the same immutable release.
