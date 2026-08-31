@@ -42,7 +42,7 @@ The public demo must not depend on user login, local storage as canonical data, 
 - [x] A real browser agent has discovered all 12 registered tools and successfully called `get_active_case` and `focus_canvas_entities` on August 31.
 - [ ] The complete flagship flow works end to end in manual mode and WebMCP mode.
 - [ ] The live URL works from a fresh logged-out/incognito session on another machine or browser profile.
-- [ ] The public repository and root open-source license are visible while logged out.
+- [x] The public repository is available at `https://github.com/Avinash1286/benchpilot` with the MIT license at the repository root.
 - [ ] The public YouTube video is under three minutes, contains spoken audio about the project, and works while logged out.
 - [ ] The description makes the case for WebMCP and human-agent collaboration rather than listing features.
 - [ ] All teammates, if any, are invited and have accepted before the deadline.
